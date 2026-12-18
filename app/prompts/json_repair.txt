@@ -1,0 +1,13 @@
+The previous model output failed JSON parsing or Pydantic schema validation.
+
+Target JSON Schema:
+{schema_json}
+
+Validation / Parse Error:
+{error_message}
+
+Malformed Output:
+{raw_output}
+
+Fix the output so that it is STRICTLY valid JSON conforming to the target schema.
+Do NOT include markdown fences, comments, or explanatory prose — output ONLY the JSON object.

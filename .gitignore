@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/chroma_db/
+data/interview_coach.db
+data/analytics/
+data/crewai_runtime/
+*.log
